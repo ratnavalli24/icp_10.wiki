@@ -42,6 +42,8 @@ Below are the Screenshots of the Heroku app deployment.
 
 ![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/output%20icp-10.JPG)
 
+![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/output%20icp-101.JPG)
+
 
 
 
